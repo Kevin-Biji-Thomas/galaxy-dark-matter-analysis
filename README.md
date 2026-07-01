@@ -1,6 +1,6 @@
 # Galaxy Mass vs Dark Matter Ratio Analysis
 
-This project analyzes the relationship between total galaxy mass and dark matter ratio using Python. The goal is to explore how dark matter content varies across different galaxies using simple observational-style data.
+This project analyzes the relationship between total galaxy mass and dark matter ratio using Python. The goal is to explore how dark matter content varies across dwarf galaxies using observational data from McConnachie (2012).
 
 A scatter plot is used to visualize the relationship, with a logarithmic scale applied to the y-axis (semi-log plot) for better representation of values across different magnitudes.
 
