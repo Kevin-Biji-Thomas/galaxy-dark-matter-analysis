@@ -30,4 +30,4 @@ A scatter plot is used to visualize the relationship, with a logarithmic scale a
 Install dependency using:
 
 ```bash
-pip install matplotlib '''
+pip install matplotlib
